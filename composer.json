@@ -12,12 +12,12 @@
     ],
     "require": {
         "php": "^8.2",
-        "tarantool/client": "^0.11"
+        "tarantool/client": "^0.11 || ^0.12"
     },
     "require-dev": {
         "friendsofphp/php-cs-fixer": "^3.0",
         "phpunit/phpunit": "^10.5",
-        "tarantool/phpunit-extras": "^0.3.2",
+        "tarantool/phpunit-extras": "^0.3.3",
         "vimeo/psalm": "^5.23|^6"
     },
     "autoload": {
